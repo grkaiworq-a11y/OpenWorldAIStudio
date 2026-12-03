@@ -14,7 +14,7 @@ targets:
     type: application
     platform: iOS
     sources:
-      - path: Sources
+      - path: .
     settings:
       base:
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
